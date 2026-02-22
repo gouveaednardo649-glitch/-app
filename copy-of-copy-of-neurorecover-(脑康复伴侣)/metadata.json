@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of NeuroRecover (脑康复伴侣)",
+  "description": "An accessible, AI-powered rehabilitation assistant for post-stroke recovery, featuring personalized plans, simple reminders, and one-touch SOS.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
